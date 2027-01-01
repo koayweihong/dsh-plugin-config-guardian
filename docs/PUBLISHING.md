@@ -3,9 +3,9 @@
 > **状态：已发布** `dsh-plugin-config-guardian@0.1.0`
 > - npm：<https://www.npmjs.com/package/dsh-plugin-config-guardian>
 > - 发布时间：`2026-12-31T11:22:40.956Z`（epoch `1798716160`）
-> - 现成索引 URL（精确时间戳 `1798716160`，推荐）：
->   - jsDelivr GitHub 镜像（**已验证 200**）：`https://cdn.jsdelivr.net/gh/koayweihong/dsh-plugin-config-guardian@v0.1.0/market/index.json`
->   - GitHub Pages（已开启，构建状态待确认，见 §3）：`https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json`
+> - 现成索引 URL（精确时间戳 `1798716160`，均已验证 200）：
+>   - GitHub Pages（推荐）：`https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json`
+>   - jsDelivr GitHub 镜像：`https://cdn.jsdelivr.net/gh/koayweihong/dsh-plugin-config-guardian@v0.1.0/market/index.json`
 > - 备选（npm tarball，内为预填时间戳 `1798715124`，早约 17 分钟）：
 >   - `https://cdn.jsdelivr.net/npm/dsh-plugin-config-guardian@0.1.0/market/index.json`
 >   - `https://unpkg.com/dsh-plugin-config-guardian@0.1.0/market/index.json`
@@ -52,9 +52,9 @@ npm stage approve <stage-id>
 
 ## 3. 索引托管（已就绪）
 
-- **推荐（精确时间戳 `1798716160`，已验证 200）**：jsDelivr GitHub 镜像 —— `https://cdn.jsdelivr.net/gh/koayweihong/dsh-plugin-config-guardian@v0.1.0/market/index.json`（已打 tag `v0.1.0`；也可用 `@main` 跟最新）。
+- **推荐（精确时间戳 `1798716160`，已验证 200）**：GitHub Pages —— `https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json`（main / 根目录 + `.nojekyll`；2027-01-01 构建成功，返回 `publishTimestamp: 1798716160`、`author: koayweihong`，图标 `market/icons/guardian.svg` 200）。
+- **镜像**：jsDelivr GitHub —— `https://cdn.jsdelivr.net/gh/koayweihong/dsh-plugin-config-guardian@v0.1.0/market/index.json`（tag `v0.1.0`；也可用 `@main` 跟最新）。
 - **备选（npm tarball）**：`https://cdn.jsdelivr.net/npm/dsh-plugin-config-guardian@0.1.0/market/index.json` / unpkg（tarball 内 `publishTimestamp` 为打包预填 `1798715124`）。
-- **GitHub Pages**：已开启（main / 根目录，含 `.nojekyll`）；2027-01-01 实测 legacy 构建 `errored: Page build failed` / 后续卡在 `building`，`https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json` 暂未生效；不阻塞上架（jsDelivr 已可用）。构建完成后可切换为 Pages 地址。
 - 仓库：<https://github.com/koayweihong/dsh-plugin-config-guardian>（public；topics：`dsh-plugin` `deepseek-harness` `dsh` `plugin-manager` `cordis`；description 与 homepage 已设）。`icons/guardian.svg` 按索引 URL 相对解析；要求 HTTPS、2xx、不重定向、≤128 MiB。
 
 ## 4. 用户侧如何装
@@ -71,7 +71,7 @@ npm stage approve <stage-id>
 - [x] `test/validate-market-index.mjs` 两个索引文件 `OK`。
 - [x] jsDelivr / unpkg 索引 URL 返回 200。
 - [x] profile 从 npm 安装 `0.1.0` 并激活：`include:guardian` `enabled:true, fiberPhase:active`、Config `status:schema`。
-- [x] GitHub 仓库创建（public）+ topics + homepage；源码已推送（首提交 `8d06ca7`，27 文件）；GitHub Pages 已开启（构建状态待确认；精确索引走 jsDelivr GitHub 镜像，已验证 200）。
+- [x] GitHub 仓库创建（public）+ topics + homepage；源码已推送（首提交 `8d06ca7`，27 文件）；GitHub Pages 已构建成功（`https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json` 已验证 200，精确时间戳；图标 200）；jsDelivr GitHub 镜像同样 200。
 - [x] 降噪后 `/guard check` 真实输出复核（2026-12-31 19:43：兼容 161 / 官方内置 99 / 提示 2 / 问题 5，与预期一致）。
 - [ ] 干净 profile 安装复核（可选）。
 
