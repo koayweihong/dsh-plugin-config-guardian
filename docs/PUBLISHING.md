@@ -3,9 +3,13 @@
 > **状态：已发布** `dsh-plugin-config-guardian@0.1.0`
 > - npm：<https://www.npmjs.com/package/dsh-plugin-config-guardian>
 > - 发布时间：`2026-12-31T11:22:40.956Z`（epoch `1798716160`）
-> - 现成索引 URL：
+> - 现成索引 URL（精确时间戳 `1798716160`，推荐）：
+>   - GitHub Pages：`https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json`
+>   - jsDelivr GitHub 镜像：`https://cdn.jsdelivr.net/gh/koayweihong/dsh-plugin-config-guardian@v0.1.0/market/index.json`
+> - 备选（npm tarball，内为预填时间戳 `1798715124`，早约 17 分钟）：
 >   - `https://cdn.jsdelivr.net/npm/dsh-plugin-config-guardian@0.1.0/market/index.json`
 >   - `https://unpkg.com/dsh-plugin-config-guardian@0.1.0/market/index.json`
+> - 源码仓库：<https://github.com/koayweihong/dsh-plugin-config-guardian>（public；topics：`dsh-plugin`、`deepseek-harness`、`dsh`、`plugin-manager`、`cordis`；Pages 已开启）
 > - 说明：本仓库 `market/index.json` 的 `publishTimestamp` 已回填精确值 `1798716160`；npm tarball 内的那份是打包时预填的 `1798715124`（早约 17 分钟，只影响「Publish date」排序展示）。把索引改放仓库/静态主机后即为精确值（见第 3 节）。
 > - 本文件记录的是 2026-12 的实况（npm 已强制交互式 2FA + staged publishing）。
 
@@ -46,10 +50,12 @@ npm stage approve <stage-id>
 
 > 若你拥有带 Bypass 2FA 的 granular token 且 npm 允许直发，`npm publish --access public` 仍可作为备选；遇到 `EOTP` 就改走上面 staged 流程。
 
-## 3. 索引托管
+## 3. 索引托管（已就绪）
 
-- **现成（无需部署）**：jsDelivr / unpkg 的 npm 路径（见顶部）。
-- **精确时间戳 / 正式上架**：建 GitHub 仓库并加 topic **`dsh-plugin`**，把 `market/` 放到仓库（或 GitHub Pages）；索引 URL 用 `https://cdn.jsdelivr.net/gh/<user>/<repo>@<tag>/market/index.json` 或 Pages 地址（`icons/guardian.svg` 按索引 URL 相对解析）。要求：HTTPS、2xx、不重定向、≤128 MiB。
+- **推荐（精确时间戳 `1798716160`）**：GitHub Pages —— `https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json`（main 分支根目录已开启 Pages）。
+- **镜像**：`https://cdn.jsdelivr.net/gh/koayweihong/dsh-plugin-config-guardian@v0.1.0/market/index.json`。
+- **备选（npm tarball）**：`https://cdn.jsdelivr.net/npm/dsh-plugin-config-guardian@0.1.0/market/index.json` / unpkg（tarball 内 `publishTimestamp` 为打包预填 `1798715124`）。
+- 仓库：<https://github.com/koayweihong/dsh-plugin-config-guardian>（public；topics：`dsh-plugin` `deepseek-harness` `dsh` `plugin-manager` `cordis`；description 与 homepage 已设）。`icons/guardian.svg` 按索引 URL 相对解析；要求 HTTPS、2xx、不重定向、≤128 MiB。
 
 ## 4. 用户侧如何装
 
@@ -65,6 +71,7 @@ npm stage approve <stage-id>
 - [x] `test/validate-market-index.mjs` 两个索引文件 `OK`。
 - [x] jsDelivr / unpkg 索引 URL 返回 200。
 - [x] profile 从 npm 安装 `0.1.0` 并激活：`include:guardian` `enabled:true, fiberPhase:active`、Config `status:schema`。
+- [x] GitHub 仓库创建（public）+ topics + homepage；源码已推送（首提交 `8d06ca7`，27 文件）；GitHub Pages 已开启（精确索引 URL 见顶部）。
 - [x] 降噪后 `/guard check` 真实输出复核（2026-12-31 19:43：兼容 161 / 官方内置 99 / 提示 2 / 问题 5，与预期一致）。
 - [ ] 干净 profile 安装复核（可选）。
 

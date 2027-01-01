@@ -6,10 +6,12 @@
 - `/guard check` — 检查插件版本声明对 DSH 0.4.0-rc.2 的兼容性（只读）
 - `/guard rollback <快照文件>` — 先写回滚前快照，再逐行恢复；失败即停
 
+GitHub：<https://github.com/koayweihong/dsh-plugin-config-guardian> · npm：<https://www.npmjs.com/package/dsh-plugin-config-guardian> · 索引（GitHub Pages，精确时间戳）：`https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json`
+
 ## 安装
 
 - **本地 / 开发**：DSH 的 **插件 → 添加插件** 选择本目录（或 `plugin_manager install_bundle`，目标为本目录绝对路径）。包名 `dsh-plugin-config-guardian`，声明 `engines.dsh: ^0.4.0-rc.2`。
-- **已发布（npm 0.1.0）**：`dsh-plugin-config-guardian@0.1.0`（<https://www.npmjs.com/package/dsh-plugin-config-guardian>）。索引可直接用 `https://cdn.jsdelivr.net/npm/dsh-plugin-config-guardian@0.1.0/market/index.json`：开启实验性 **Custom plugin indexes** → **发现（Discover）→ 添加索引源** → 安装；或直接安装 npm 包。
+- **已发布（npm 0.1.0）**：`dsh-plugin-config-guardian@0.1.0`（<https://www.npmjs.com/package/dsh-plugin-config-guardian>）。索引可直接用 **GitHub Pages** `https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json`（精确时间戳；备选 `https://cdn.jsdelivr.net/gh/koayweihong/dsh-plugin-config-guardian@v0.1.0/market/index.json` 或 npm 版 `https://cdn.jsdelivr.net/npm/dsh-plugin-config-guardian@0.1.0/market/index.json`）：开启实验性 **Custom plugin indexes** → **发现（Discover）→ 添加索引源** → 安装；或直接安装 npm 包。
 
 ## 发布（维护者）
 
@@ -17,7 +19,7 @@
 
 1. `npm stage publish . --access public` 暂存 → 在 npmjs.com **Staged Packages**（或 `npm stage approve <id>`）用 2FA 批准（npm 现已要求发布交互式 2FA，直发 `npm publish` 会 `EOTP`）。
 2. 发布后更新 `market/index.json` 的 `publishTimestamp` 为真实发布时间（或用官方参考生成器重新生成）。
-3. 索引已随包发布（jsDelivr/unpkg npm 路径）；更正式可托管 `market/` 到 GitHub Pages / 静态主机。
+3. 索引已托管：GitHub Pages（`https://koayweihong.github.io/dsh-plugin-config-guardian/market/index.json`，精确时间戳）与 npm tarball 路径（jsDelivr/unpkg）。
 4. 仓库加 `dsh-plugin` topic，回填 `author`/`homepage`/`repository`。
 
 ## 开发与测试
