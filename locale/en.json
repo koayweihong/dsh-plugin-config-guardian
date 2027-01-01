@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin guardian",
+    "description": "On-demand local plugin-config snapshot, compatibility check, and rollback: /guard snapshot, /guard check, /guard rollback. No timers, no standing listeners, zero runtime token cost.",
+    "detail": "docs/DETAIL.md"
+  }
+}

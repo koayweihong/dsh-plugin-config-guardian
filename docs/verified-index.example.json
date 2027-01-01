@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Plugin guardian",
+    "zh": "插件守护"
+  },
+  "description": {
+    "en": "On-demand snapshot, compatibility check, and rollback for DeepSeek Harness plugin configuration",
+    "zh": "按需快照、兼容性检查与回滚 DeepSeek Harness 插件配置"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-config-guardian",
+      "title": {
+        "en": "Plugin guardian",
+        "zh": "插件守护"
+      },
+      "description": {
+        "en": "Snapshot all plugin rows and their config, check plugin engine compatibility against the running DSH version, and roll back row by row. No timers, no standing listeners, zero runtime token cost.",
+        "zh": "快照全部插件行与配置、按运行版本检查插件兼容性、逐行回滚配置；无定时器、无常驻监听、零运行时 token 开销。"
+      },
+      "icon": "icons/guardian.svg",
+      "author": "koayweihong",
+      "homepage": "https://github.com/koayweihong/dsh-plugin-config-guardian#readme",
+      "repository": { "url": "https://github.com/koayweihong/dsh-plugin-config-guardian" },
+      "metadata": {
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "snapshot",
+          "rollback",
+          "compatibility"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798716160,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}

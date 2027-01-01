@@ -1,0 +1,7 @@
+{
+  "name": "fixture-bad-engines",
+  "version": "1.0.0",
+  "engines": {
+    "dsh": "^0.5.0"
+  }
+}

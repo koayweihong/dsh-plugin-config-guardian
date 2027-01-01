@@ -1,0 +1,7 @@
+{
+  "name": "fixture-rc-peer",
+  "version": "1.0.0",
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  }
+}

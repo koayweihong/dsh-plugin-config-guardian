@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "插件守护",
+    "description": "按需触发本机插件配置快照、兼容性检查与回滚：/guard snapshot、/guard check、/guard rollback。无定时器、无常驻监听、零运行时 token 开销。",
+    "detail": "docs/DETAIL.md"
+  }
+}

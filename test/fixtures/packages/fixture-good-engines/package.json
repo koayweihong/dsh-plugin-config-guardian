@@ -1,0 +1,7 @@
+{
+  "name": "fixture-good-engines",
+  "version": "1.0.0",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  }
+}
