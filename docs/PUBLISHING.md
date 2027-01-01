@@ -84,3 +84,11 @@ npm stage approve <stage-id>
 
 - **发布 token 用完即删**（npmjs.com → Access Tokens → Delete）；之前贴到聊天里的 **recovery codes 请 Regenerate**；不要在任何聊天/日志里贴 token、恢复码、动态码。
 - ⚠️ **教训（2026-12-31 19:24 实测）**：对 `link:` 安装的 bundle 执行 `plugin_manager remove_bundle` 后，被链接的**源码目录内容被清空**（目录 mtime 19:24:01 与操作时间吻合；推断为 remove 流程清理了 link 目标）。本次已从 profile 的 npm 安装副本恢复运行时/文档/market，并从会话重建 `test/`（64 断言 + 1420 组合全过）；但**开发期请务必先 git 提交/备份**，或优先用复制安装而非 link；升级发布版前先备份源码。
+
+## 8. 社区推广记录（2027-01-01）
+
+- DSH Discussions（Show Your Plugins!）：https://github.com/deepseek-ai/deepseek-harness/discussions/17183
+- awesome-dsh-plugin PR：https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/28813（data/plugins/koayweihong__dsh-plugin-config-guardian.yml，category dev；PR check SUCCESS）
+- GitHub Release：https://github.com/koayweihong/dsh-plugin-config-guardian/releases/tag/v0.1.0
+- 仓库 Discussions 已开启；issues 开放。
+- 未做（需账号手动）：V2EX / 即刻 / 知乎 发帖。
