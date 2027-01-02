@@ -5,7 +5,7 @@
  * 验收 3（3 类故障可读报错）、验收 4（schemaVersion 校验）+ 输出截断/域警告/自身行最后。
  * 运行（经 DSH 运行时）：
  *   $env:ELECTRON_RUN_AS_NODE='1'
- *   & $env:DSH_NODE_EXECUTABLE "C:\...\dsh-plugin-guardian\test\offline-harness.mjs"
+ *   & $env:DSH_NODE_EXECUTABLE "C:\...\dsh-plugin-config-guardian\test\offline-harness.mjs"
  */
 import { registerHooks, register } from 'node:module'
 import fs from 'node:fs'

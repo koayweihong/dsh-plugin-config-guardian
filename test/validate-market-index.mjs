@@ -3,7 +3,7 @@
  * market/index.json 与 docs/verified-index.example.json 是否为合法的 format-1 索引。
  * 运行（经 DSH 运行时）：
  *   $env:ELECTRON_RUN_AS_NODE='1'
- *   & $env:DSH_NODE_EXECUTABLE "C:\...\dsh-plugin-guardian\test\validate-market-index.mjs"
+ *   & $env:DSH_NODE_EXECUTABLE "C:\...\dsh-plugin-config-guardian\test\validate-market-index.mjs"
  */
 import fs from 'node:fs'
 import path from 'node:path'

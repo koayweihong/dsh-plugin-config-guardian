@@ -2,7 +2,7 @@
  * 对照安装内真实 node-semver（7.x）验证 lib/semver-check.js 的等价性。
  * 运行方式（由 DSH 安装的 Electron 提供 Node）：
  *   $env:ELECTRON_RUN_AS_NODE='1'
- *   & $env:DSH_NODE_EXECUTABLE "C:\...\dsh-plugin-guardian\test\semver-equivalence.mjs"
+ *   & $env:DSH_NODE_EXECUTABLE "C:\...\dsh-plugin-config-guardian\test\semver-equivalence.mjs"
  * 全部范围 × 版本组合必须一致，否则以非零码退出。
  */
 import { createRequire } from 'node:module'
